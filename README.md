@@ -45,6 +45,3 @@ Gałąź `marketing` została scalona z `main` w trybie **fast-forward**. Git pr
 
 
 
-## Napotkane problemy
-
-
