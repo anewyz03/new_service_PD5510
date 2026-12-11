@@ -1,0 +1,4 @@
+Ankieta dla pacjentów:
+1. Czy kiedykolwiek korzystałes z pobrania krwi w domu? (tak/nie)
+2. Jakie są Twoje główne obway związane z ta usługą?
+3. Czy wolisz pobranie w domu zamiast wozyty w punkcie pobrań? Tak/Nie, Dlaczego?
