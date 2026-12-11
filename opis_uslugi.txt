@@ -1,0 +1,3 @@
+Nazwa usługi: Mobline pobieranie krwi w domu pacjenta
+Opis: Usługa umożliwia pacjentom wykonanie badań krwi bez wychodzenia z domu. Wykwalifikowana pielęgniarka przyjeżdża do pacjenta ze sprzętem do pobrania, a próbki sa przewożone do laboratorium. Wyniki badań są udostępaniane pacjentowi online oraz przesyłane do lekarza prowadzącego do wglądu i analizy.
+Cele: Poprawa dostępności badań dla osób starszych i niepełnosprawnych oraz skrócenie czasu oczekiwania na diagnostykę. 
