@@ -1,0 +1,4 @@
+Potencjalne ryzyka:
+1. Utrudnienia w transporcie próbek i ryzyko ich zanieczyszczenia lub opóźnienia.
+2. Wyższe koszty logistyczne w porównaniu ze stacjonarnym punktem pobrań.
+3. Ryzyko naruszenia danych pacjentów przy udostępnianiu wyników online. 
